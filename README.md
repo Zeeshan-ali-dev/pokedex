@@ -1,17 +1,16 @@
-````
 # PokeDex
 
 ## Installation
 
-```bash
+bash
 npm i
-```
+
 
 ## Run
 
-```bash
+bash
 npm run dev
-```
+
 
 ## Description
 
@@ -31,4 +30,4 @@ The app also remembers your last scroll position when navigating back from the d
 - Add dark/light mode themes.
 - Add pagination or infinite scroll for smoother navigation.
 - Include a toggle for shiny sprites and more animations.
-````
+
